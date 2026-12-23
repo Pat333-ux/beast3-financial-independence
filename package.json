@@ -1,0 +1,34 @@
+{
+  "name": "beast3-financial-independence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent financial administration, accounting, payment-provider integration, resource management, and operational continuity infrastructure for BEAST System 3.0.",
+  "license": "MIT",
+  "author": "New World Order Health and Wellbeing Ministries DAO, LLC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pat333-ux/beast3-financial-independence.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "eslint": "^9.22.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
