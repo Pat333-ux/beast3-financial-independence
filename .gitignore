@@ -1,0 +1,72 @@
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+service-account*.json
+
+# Local configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Test artifacts
+.nyc_output/
+playwright-report/
+test-results/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Database files and local financial data
+*.sqlite
+*.sqlite3
+*.db
+database/local/
+database/backups/
+financial-exports/
+private-reports/
+
+# Blockchain and wallet secrets
+wallet-backups/
+keystore/
+*.seed
+*.mnemonic
+
+# Deployment artifacts
+.vercel/
+.netlify/
+.turbo/
+
+# Operating system files
+.Trash-*
+Desktop.ini
