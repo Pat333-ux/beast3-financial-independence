@@ -1,0 +1,22 @@
+beast3-financial-independence/
+├── .github/
+│   └── workflows/
+├── config/
+├── database/
+│   ├── migrations/
+│   └── schema.sql
+├── docs/
+├── src/
+│   ├── accounting/
+│   ├── administration/
+│   ├── audit/
+│   ├── continuity/
+│   ├── integrations/
+│   └── treasury/
+├── tests/
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── package.json
+├── README.md
+└── tsconfig.json
